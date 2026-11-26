@@ -1,0 +1,7 @@
+services:
+  app:
+    image: ghcr.io/mathramosjr/fase1-devops:latest
+    container_name: lista-tarefas
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
